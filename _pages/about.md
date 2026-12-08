@@ -1,6 +1,8 @@
 ---
 permalink: /
 title: "About me"
+seo_title: "Hugo Fruchet - PhD student, Machine Learning & RL"
+description: "PhD student in machine learning at ISIR (Sorbonne Université) and Inria ARGO. Research on scalable reinforcement learning and LLM post-training."
 author_profile: true
 redirect_from: 
   - /about/
